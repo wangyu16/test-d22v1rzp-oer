@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "packageId": "pkg-test-d22v1rzp",
+  "title": "Test",
+  "description": "",
+  "keywords": [],
+  "discipline": "chemistry",
+  "courseContext": {},
+  "license": "CC-BY-4.0",
+  "unitTerm": "chapter",
+  "createdAt": "2026-07-14T09:34:10.329Z",
+  "publicRepo": {
+    "owner": "wangyu16",
+    "name": "test-d22v1rzp-oer"
+  },
+  "privateRepo": {
+    "owner": "wangyu16",
+    "name": "test-d22v1rzp-private"
+  }
+}
